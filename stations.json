@@ -673,7 +673,7 @@
     "country": "Afghanistan",
     "category": "pashto",
     "order": 34,
-    "active": true,
+    "active": false,
     "mirrors": [
       "http://stream.cloud.radiosrood.com:8000/live"
     ],
