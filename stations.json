@@ -207,7 +207,7 @@
     "country": "Afghanistan",
     "category": "pashto",
     "order": 10,
-    "active": true,
+    "active": false,
     "mirrors": [],
     "urlBitrates": {
       "https://radio.hewadict.com/proxy/tislamradio?mp=/stream": 128
@@ -814,7 +814,7 @@
     "country": "Afghanistan",
     "category": "pashto",
     "order": 40,
-    "active": true,
+    "active": false,
     "mirrors": [],
     "urlBitrates": {
       "http://stream.pamirradio.com:8000/live": 128
