@@ -207,7 +207,7 @@
     "country": "Afghanistan",
     "category": "pashto",
     "order": 10,
-    "active": false,
+    "active": true,
     "mirrors": [],
     "urlBitrates": {
       "https://radio.hewadict.com/proxy/tislamradio?mp=/stream": 128
@@ -505,7 +505,7 @@
     "country": "France",
     "category": "iran",
     "order": 25,
-    "active": true,
+    "active": false,
     "mirrors": [],
     "urlBitrates": {
       "http://live02.rfi.fr/rfienpersan-64k.mp3": 64
@@ -725,7 +725,7 @@
     "country": "Pakistan",
     "category": "pashto",
     "order": 36,
-    "active": true,
+    "active": false,
     "mirrors": [
       "https://whmsonic.radio.gov.pk:8060/relay?type=http&nocache=9"
     ],
